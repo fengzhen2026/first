@@ -99,7 +99,7 @@ const navLinks = [
   left: 0;
   width: 0;
   height: 2px;
-  background-color: var(--primary);
+  background: linear-gradient(90deg, #0284c7 0%, #38bdf8 100%);
   transition: var(--transition);
 }
 

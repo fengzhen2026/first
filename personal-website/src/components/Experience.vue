@@ -2,45 +2,45 @@
 const experiences = [
   {
     period: '2022 - 至今',
-    title: '高级软件工程师',
+    title: '高级软件工程�?,
     company: '知名科技公司',
-    description: '负责核心产品架构设计与开发，带领团队完成多个大型项目，优化系统性能提升40%。',
+    description: '负责核心产品架构设计与开发，带领团队完成多个大型项目，优化系统性能提升40%�?,
     tags: ['架构设计', '团队管理', '性能优化']
   },
   {
     period: '2019 - 2022',
     title: '全栈开发工程师',
     company: '创新型互联网企业',
-    description: '参与多个产品从零到一的开发，负责前后端技术选型和核心模块开发。',
-    tags: ['全栈开发', '产品迭代', '技术选型']
+    description: '参与多个产品从零到一的开发，负责前后端技术选型和核心模块开发�?,
+    tags: ['全栈开�?, '产品迭代', '技术选型']
   },
   {
     period: '2018 - 2019',
     title: '前端开发工程师',
     company: '数字营销公司',
-    description: '负责客户网站开发和维护，与设计师紧密配合，确保交付高质量的用户界面。',
-    tags: ['前端开发', '响应式设计', '客户协作']
+    description: '负责客户网站开发和维护，与设计师紧密配合，确保交付高质量的用户界面�?,
+    tags: ['前端开�?, '响应式设�?, '客户协作']
   }
 ]
 
 const projects = [
   {
-    title: '企业级电商平台',
-    description: '为大型零售企业开发的B2B电商平台，支持百万级SKU管理和复杂的价格策略。',
+    title: '企业级电商平�?,
+    description: '为大型零售企业开发的B2B电商平台，支持百万级SKU管理和复杂的价格策略�?,
     tags: ['Vue.js', 'Node.js', 'PostgreSQL'],
-    link: '#'
+    
   },
   {
     title: '智能数据分析系统',
-    description: '基于AI的数据可视化分析平台，帮助客户实时洞察业务数据。',
+    description: '基于AI的数据可视化分析平台，帮助客户实时洞察业务数据�?,
     tags: ['React', 'Python', 'TensorFlow'],
-    link: '#'
+    
   },
   {
     title: '企业协作平台',
-    description: '支持远程办公的协作工具，集成即时通讯、任务管理和文档协作功能。',
+    description: '支持远程办公的协作工具，集成即时通讯、任务管理和文档协作功能�?,
     tags: ['TypeScript', 'WebSocket', 'MongoDB'],
-    link: '#'
+    
   }
 ]
 </script>
@@ -81,7 +81,7 @@ const projects = [
           <div class="project-tags">
             <span v-for="tag in project.tags" :key="tag" class="tech-tag">{{ tag }}</span>
           </div>
-          <a :href="project.link" class="project-link">了解更多 →</a>
+          <a v-if="project.link" :href="project.link" class="project-link">了解更多 �?/a>
         </div>
       </div>
     </div>
@@ -135,12 +135,21 @@ const projects = [
   background: var(--bg-light);
   border-radius: 12px;
   border: 1px solid var(--border);
+  transition: var(--transition);
+}
+
+.timeline-content:hover {
+  border-color: rgba(14, 165, 233, 0.3);
+  box-shadow: 0 10px 25px -5px rgba(14, 165, 233, 0.15);
 }
 
 .timeline-content .period {
   font-size: 0.9rem;
-  color: var(--primary);
-  font-weight: 600;
+  background: linear-gradient(90deg, #0284c7 0%, #0ea5e9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 700;
   display: block;
   margin-bottom: 8px;
 }
@@ -183,7 +192,7 @@ const projects = [
 
 .tag {
   padding: 4px 12px;
-  background: var(--primary);
+  background: linear-gradient(135deg, #0284c7 0%, #0ea5e9 100%);
   color: var(--bg-white);
   border-radius: 4px;
   font-size: 0.8rem;
@@ -210,8 +219,9 @@ const projects = [
 
 .project-card:hover {
   transform: translateY(-4px);
-  box-shadow: var(--shadow-md);
+  box-shadow: 0 15px 30px -5px rgba(14, 165, 233, 0.2);
   background: var(--bg-white);
+  border-color: rgba(14, 165, 233, 0.3);
 }
 
 .project-card h3 {

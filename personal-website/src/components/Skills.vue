@@ -85,7 +85,8 @@ const skillCategories = [
   margin-bottom: 32px;
   color: var(--primary);
   padding-bottom: 16px;
-  border-bottom: 2px solid var(--border);
+  border-bottom: 2px solid;
+  border-image: linear-gradient(90deg, var(--primary) 0%, var(--primary-light) 100%) 1;
 }
 
 .skill-list {
@@ -126,9 +127,10 @@ const skillCategories = [
 
 .skill-progress {
   height: 100%;
-  background: linear-gradient(90deg, var(--primary) 0%, var(--primary-light) 100%);
+  background: linear-gradient(90deg, #0284c7 0%, #38bdf8 50%, #0ea5e9 100%);
   border-radius: 4px;
   transition: width 1s ease-out;
+  box-shadow: 0 0 10px rgba(14, 165, 233, 0.3);
 }
 
 @media (max-width: 768px) {

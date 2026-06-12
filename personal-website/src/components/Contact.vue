@@ -9,7 +9,7 @@ const formData = ref({
 })
 
 const handleSubmit = () => {
-  alert('感谢您的留言！我会尽快回复您。')
+  alert('感谢您的留言！我会尽快回复您�?)
   formData.value = { name: '', email: '', subject: '', message: '' }
 }
 
@@ -17,27 +17,27 @@ const contactInfo = [
   {
     icon: '📧',
     title: '电子邮件',
-    value: 'your.email@example.com',
-    link: 'mailto:your.email@example.com'
+    value: 'fengzhen@outlook.com',
+    link: 'mailto:fengzhen@outlook.com'
   },
   {
     icon: '📱',
     title: '联系电话',
-    value: '+86 138 0000 0000',
-    link: 'tel:+8613800000000'
+    value: '请通过邮件联系',
+    link: null
   },
   {
     icon: '📍',
-    title: '所在城市',
+    title: '所在城�?,
     value: '中国 · 北京',
     link: null
   }
 ]
 
 const socialLinks = [
-  { name: 'GitHub', icon: 'GH', link: '#' },
-  { name: 'LinkedIn', icon: 'IN', link: '#' },
-  { name: 'Twitter', icon: 'TW', link: '#' }
+  { name: 'GitHub', icon: 'GH', link: 'https://github.com' },
+  { name: 'LinkedIn', icon: 'IN', link: 'https://linkedin.com' },
+  { name: 'Twitter', icon: 'TW', link: 'https://twitter.com' }
 ]
 </script>
 
@@ -61,7 +61,7 @@ const socialLinks = [
           </div>
 
           <div class="social-links">
-            <h4>关注我</h4>
+            <h4>关注�?/h4>
             <div class="social-icons">
               <a v-for="social in socialLinks" :key="social.name"
                  :href="social.link" class="social-icon" :title="social.name">
@@ -80,7 +80,7 @@ const socialLinks = [
                 v-model="formData.name"
                 type="text"
                 required
-                placeholder="请输入您的姓名"
+                placeholder="请输入您的姓�?
               >
             </div>
             <div class="form-group">
@@ -90,7 +90,7 @@ const socialLinks = [
                 v-model="formData.email"
                 type="email"
                 required
-                placeholder="请输入您的邮箱"
+                placeholder="请输入您的邮�?
               >
             </div>
           </div>
@@ -113,11 +113,11 @@ const socialLinks = [
               v-model="formData.message"
               rows="5"
               required
-              placeholder="请详细描述您的需求..."
+              placeholder="请详细描述您的需�?.."
             ></textarea>
           </div>
 
-          <button type="submit" class="btn btn-primary submit-btn">发送消息</button>
+          <button type="submit" class="btn btn-primary submit-btn">发送消�?/button>
         </form>
       </div>
     </div>
@@ -125,7 +125,7 @@ const socialLinks = [
 
   <footer class="footer">
     <div class="container">
-      <p>&copy; {{ new Date().getFullYear() }} 你的名字. 保留所有权利。</p>
+      <p>&copy; {{ new Date().getFullYear() }} 冯震. 保留所有权利�?/p>
     </div>
   </footer>
 </template>
@@ -198,7 +198,7 @@ const socialLinks = [
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--primary);
+  background: linear-gradient(135deg, #0284c7 0%, #0ea5e9 100%);
   color: var(--bg-white);
   border-radius: 8px;
   font-size: 0.8rem;
@@ -207,9 +207,10 @@ const socialLinks = [
 }
 
 .social-icon:hover {
-  background: var(--primary-dark);
+  background: linear-gradient(135deg, #0369a1 0%, #0284c7 100%);
   color: var(--bg-white);
   transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(14, 165, 233, 0.4);
 }
 
 .contact-form {
@@ -270,7 +271,7 @@ const socialLinks = [
 }
 
 .footer {
-  background: var(--primary);
+  background: linear-gradient(135deg, #0c4a6e 0%, #0369a1 100%);
   padding: 30px 0;
   text-align: center;
 }

@@ -9,7 +9,7 @@ const subtitle = '专注于为企业提供高质量的软件解决方案，助�
       <div class="hero-content">
         <div class="hero-badge">👋 欢迎访问我的个人主页</div>
         <h1 class="hero-title">
-          你好，我是 <span class="highlight">你的名字</span><br>
+          你好，我是 <span class="highlight">冯震</span><br>
           {{ title }}
         </h1>
         <p class="hero-subtitle">{{ subtitle }}</p>
@@ -44,7 +44,7 @@ const subtitle = '专注于为企业提供高质量的软件解决方案，助�
   align-items: center;
   position: relative;
   padding-top: 80px;
-  background: linear-gradient(135deg, var(--bg-light) 0%, var(--bg-white) 100%);
+  background: linear-gradient(135deg, #e0f2fe 0%, var(--bg-white) 50%, #f0f9ff 100%);
   overflow: hidden;
 }
 
@@ -57,7 +57,7 @@ const subtitle = '专注于为企业提供高质量的软件解决方案，助�
 .hero-badge {
   display: inline-block;
   padding: 8px 16px;
-  background: rgba(30, 58, 95, 0.1);
+  background: rgba(14, 165, 233, 0.1);
   color: var(--primary);
   border-radius: 50px;
   font-size: 0.9rem;
@@ -84,7 +84,7 @@ const subtitle = '专注于为企业提供高质量的软件解决方案，助�
   left: 0;
   width: 100%;
   height: 12px;
-  background: rgba(30, 58, 95, 0.15);
+  background: linear-gradient(90deg, rgba(14, 165, 233, 0.3) 0%, rgba(56, 189, 248, 0.2) 100%);
   z-index: -1;
 }
 
@@ -130,7 +130,7 @@ const subtitle = '专注于为企业提供高质量的软件解决方案，助�
   right: -10%;
   width: 600px;
   height: 600px;
-  background: linear-gradient(135deg, rgba(30, 58, 95, 0.05) 0%, rgba(30, 58, 95, 0.02) 100%);
+  background: linear-gradient(135deg, rgba(14, 165, 233, 0.1) 0%, rgba(56, 189, 248, 0.05) 100%);
   border-radius: 50%;
   z-index: 0;
 }

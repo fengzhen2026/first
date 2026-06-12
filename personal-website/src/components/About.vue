@@ -125,8 +125,9 @@ const features = [
 
 .feature-card:hover {
   transform: translateY(-4px);
-  box-shadow: var(--shadow-md);
+  box-shadow: 0 10px 30px -5px rgba(14, 165, 233, 0.2);
   background: var(--bg-white);
+  border-color: rgba(14, 165, 233, 0.3);
 }
 
 .feature-icon {
